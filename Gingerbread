@@ -29,7 +29,7 @@ bg.Parent = main
 
 local overlay = Instance.new("Frame")
 overlay.Size = UDim2.fromScale(1, 1)
-overlay.BackgroundColor3 = Color3.new(0, 0, 0)
+overlay.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 overlay.BackgroundTransparency = 0.4
 overlay.BorderSizePixel = 0
 overlay.ZIndex = 2
@@ -107,3 +107,6 @@ end)
 close.MouseButton1Click:Connect(function()
     gui:Destroy()
 end)
+
+
+
